@@ -99,7 +99,7 @@ configurations {
 }
 
 dependencies {
-    implementation "maven.modrinth:kaleidoscope-cookery:1.6.0-neoforge+mc1.21.1"
+    implementation "maven.modrinth:kaleidoscope-cookery:1.7.0-neoforge+mc1.21.1"
     implementation "maven.modrinth:kaleidoscopetavern:1.2.0-neoforge+mc1.21.1"
 
     implementation "curse.maven:jei-238222:9205121"
