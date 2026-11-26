@@ -66,6 +66,8 @@ public final class KSCreativeSections {
                 output.accept(KSItems.TURNTABLE.get());
                 output.accept(KSItems.ROLLING_KITCHEN.get());
 //                output.accept(KSItems.WIGGLE_CAR.get());
+                output.accept(KSItems.OBSIDIAN_STOCKPOT.get());
+                output.accept(KSItems.OBSIDIAN_STOCKPOT_LID.get());
             }),
             /* 食物分区 */
             new Section("foods", () -> new ItemStack(KSItems.SLIME_KING_FLAVORED_JELLY.get()), output -> {

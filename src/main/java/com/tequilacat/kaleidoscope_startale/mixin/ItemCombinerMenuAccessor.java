@@ -20,5 +20,5 @@ public interface ItemCombinerMenuAccessor {
      * @return 玩家
      */
     @Accessor("player")
-    Player KS$getPlayer();
+    Player KST$getPlayer();
 }

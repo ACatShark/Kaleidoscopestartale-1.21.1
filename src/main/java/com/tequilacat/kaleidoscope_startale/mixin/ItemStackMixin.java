@@ -46,7 +46,7 @@ public abstract class ItemStackMixin {
             at = @At("HEAD"),
             cancellable = true
     )
-    private void KS$skipDurabilityLoss(int amount, ServerLevel level, LivingEntity entity, Consumer<Item> onBreak, CallbackInfo ci) {
+    private void KST$skipDurabilityLoss(int amount, ServerLevel level, LivingEntity entity, Consumer<Item> onBreak, CallbackInfo ci) {
         if (entity != null && entity.hasEffect(KSEffects.SMART)) {
             ci.cancel();
         }
@@ -66,7 +66,7 @@ public abstract class ItemStackMixin {
             at = @At("RETURN"),
             cancellable = true
     )
-    private void KS$fasterEating(LivingEntity entity, CallbackInfoReturnable<Integer> cir) {
+    private void KST$fasterEating(LivingEntity entity, CallbackInfoReturnable<Integer> cir) {
         ItemStack self = (ItemStack) (Object) this;
         if (entity == null || !self.has(DataComponents.FOOD) || !entity.hasEffect(KSEffects.MEAL)) {
             return;

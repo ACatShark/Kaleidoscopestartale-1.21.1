@@ -17,11 +17,17 @@ import com.tequilacat.kaleidoscope_startale.client.renderer.entity.animal.TamedC
 import com.tequilacat.kaleidoscope_startale.client.renderer.entity.animal.TamedPigRenderer;
 import com.tequilacat.kaleidoscope_startale.client.renderer.entity.vehicle.RollingKitchenRenderer;
 import com.tequilacat.kaleidoscope_startale.client.renderer.entity.vehicle.WiggleCarRenderer;
+import com.tequilacat.kaleidoscope_startale.init.KSBlockEntityTypes;
 import com.tequilacat.kaleidoscope_startale.init.KSEntities;
+import com.tequilacat.kaleidoscope_startale.init.KSItems;
+import com.github.ysbbbbbb.kaleidoscopecookery.client.render.block.StockpotBlockEntityRender;
+import com.github.ysbbbbbb.kaleidoscopecookery.item.StockpotLidItem;
+import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.world.entity.EntityType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
@@ -71,6 +77,7 @@ public class ClientEvents {
         event.registerEntityRenderer(EntityType.CAMEL, TamedCamelRenderer::new);
         event.registerEntityRenderer(KSEntities.ROLLING_KITCHEN.get(), RollingKitchenRenderer::new);
         event.registerEntityRenderer(KSEntities.WIGGLE_CAR.get(), WiggleCarRenderer::new);
+        event.registerBlockEntityRenderer(KSBlockEntityTypes.OBSIDIAN_STOCKPOT.get(), StockpotBlockEntityRender::new);
     }
 
     /**
@@ -84,6 +91,19 @@ public class ClientEvents {
     public static void registerGuiLayers(RegisterGuiLayersEvent event) {
         event.registerAbove(VanillaGuiLayers.CROSSHAIR, KaleidoscopeStartale.id("tamed_info"),
                 new TamedInfoOverlay());
+    }
+
+    /**
+     * 注册物品模型谓词。
+     * <p>
+     * 黑曜石汤锅盖举起来时切换到 using 模型。
+     *
+     * @param event 客户端初始化事件
+     */
+    @SubscribeEvent
+    public static void registerItemProperties(FMLClientSetupEvent event) {
+        event.enqueueWork(() -> ItemProperties.register(KSItems.OBSIDIAN_STOCKPOT_LID.get(),
+                StockpotLidItem.USING_PROPERTY, StockpotLidItem::getTexture));
     }
 
 }

@@ -44,7 +44,7 @@ public abstract class BambooTrayBlockEntityMixin {
 
     /** 窨制处理进度 */
     @Unique
-    private int KS$scentingProgress = 0;
+    private int KST$scentingProgress = 0;
 
     /**
      * 注入竹盘的服务端刻逻辑。
@@ -59,8 +59,8 @@ public abstract class BambooTrayBlockEntityMixin {
      * @param ci    回调信息，用于取消原方法执行
      */
     @Inject(method = "serverTick", at = @At("HEAD"), cancellable = true)
-    private static void KS$onServerTick(Level level, BlockPos pos, BlockState state,
-                                        BambooTrayBlockEntity tray, CallbackInfo ci) {
+    private static void KST$onServerTick(Level level, BlockPos pos, BlockState state,
+                                         BambooTrayBlockEntity tray, CallbackInfo ci) {
         if (level.isClientSide) {
             return;
         }
@@ -71,12 +71,12 @@ public abstract class BambooTrayBlockEntityMixin {
 
         BambooTrayBlockEntityMixin self = (BambooTrayBlockEntityMixin) (Object) tray;
 
-        if (self != null && self.KS$processScenting(level, pos, tray)) {
+        if (self != null && self.KST$processScenting(level, pos, tray)) {
             ci.cancel();
             return;
         }
 
-        if (self != null && self.KS$processFermenting(level, pos, tray)) {
+        if (self != null && self.KST$processFermenting(level, pos, tray)) {
             ci.cancel();
         }
     }
@@ -94,7 +94,7 @@ public abstract class BambooTrayBlockEntityMixin {
      * @return 本次处理是否产生了变化
      */
     @Unique
-    private boolean KS$processScenting(Level level, BlockPos pos, BambooTrayBlockEntity tray) {
+    private boolean KST$processScenting(Level level, BlockPos pos, BambooTrayBlockEntity tray) {
         List<RecipeHolder<ScentingRecipe>> recipes = level.getRecipeManager().getAllRecipesFor(KSRecipes.SCENTING_TYPE);
         if (recipes.isEmpty()) {
             return false;
@@ -108,16 +108,16 @@ public abstract class BambooTrayBlockEntityMixin {
                 .orElse(null);
 
         if (recipe == null) {
-            if (KS$scentingProgress != 0) {
-                KS$scentingProgress = 0;
+            if (KST$scentingProgress != 0) {
+                KST$scentingProgress = 0;
                 ((BaseBlockEntity) (Object) this).refresh();
             }
             return false;
         }
 
-        KS$scentingProgress += 19;
+        KST$scentingProgress += 19;
 
-        if (KS$scentingProgress >= recipe.duration()) {
+        if (KST$scentingProgress >= recipe.duration()) {
             // 计算能组成多少组配方
             NonNullList<ItemStack> remaining = NonNullList.create();
             for (ItemStack stack : items) {
@@ -136,7 +136,7 @@ public abstract class BambooTrayBlockEntityMixin {
                 maxSets = Math.min(maxSets, available);
             }
             if (maxSets <= 0) {
-                KS$scentingProgress = 0;
+                KST$scentingProgress = 0;
                 return true;
             }
             // 按组数一次性消耗所有原料
@@ -202,7 +202,7 @@ public abstract class BambooTrayBlockEntityMixin {
                     remaining2 -= toPlace;
                 }
             }
-            KS$scentingProgress = 0;
+            KST$scentingProgress = 0;
         }
 
         ((BaseBlockEntity) (Object) this).refresh();
@@ -222,7 +222,7 @@ public abstract class BambooTrayBlockEntityMixin {
      * @return 本次处理是否产生了变化
      */
     @Unique
-    private boolean KS$processFermenting(Level level, BlockPos pos, BambooTrayBlockEntity tray) {
+    private boolean KST$processFermenting(Level level, BlockPos pos, BambooTrayBlockEntity tray) {
         List<RecipeHolder<FermentingRecipe>> recipes = level.getRecipeManager().getAllRecipesFor(KSRecipes.FERMENTING_TYPE);
         if (recipes.isEmpty()) {
             return false;

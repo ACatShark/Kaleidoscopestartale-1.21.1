@@ -9,7 +9,6 @@ import net.neoforged.bus.api.IEventBus;
 public interface KSBlockEntities {
     DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES = DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, KaleidoscopeStartale.MODID);
 
-
     static void register(IEventBus bus){
         BLOCK_ENTITIES.register(bus);
     }

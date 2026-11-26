@@ -1,0 +1,16 @@
+{
+  "overrides": [
+    {
+      "model": "kaleidoscope_startale:item/obsidian_stockpot_lid_normal",
+      "predicate": {
+        "kaleidoscope_cookery:using": 0.0
+      }
+    },
+    {
+      "model": "kaleidoscope_startale:item/obsidian_stockpot_lid_using",
+      "predicate": {
+        "kaleidoscope_cookery:using": 1.0
+      }
+    }
+  ]
+}

@@ -113,6 +113,7 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
 
         // ==================== 工具 ====================
         dropSelf(KSBlocks.TURNTABLE.get());
+        dropSelf(KSBlocks.OBSIDIAN_STOCKPOT.get());
 
     }
 

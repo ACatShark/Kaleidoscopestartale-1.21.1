@@ -35,7 +35,7 @@ public abstract class FoodDataMixin {
                     target = "Lnet/minecraft/world/level/GameRules;getBoolean(Lnet/minecraft/world/level/GameRules$Key;)Z"
             )
     )
-    private boolean kaleidoscope$disableNaturalRegen(GameRules rules, GameRules.Key<GameRules.BooleanValue> key, Player player) {
+    private boolean KST$disableNaturalRegen(GameRules rules, GameRules.Key<GameRules.BooleanValue> key, Player player) {
         return rules.getBoolean(key) && !player.hasEffect(KSEffects.BLOODTHIRST);
     }
 }

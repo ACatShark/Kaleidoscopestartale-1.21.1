@@ -102,6 +102,8 @@ public interface KSBlocks {
     // ==================== 工具 ====================
     /** 转台 */
     DeferredBlock<Block> TURNTABLE = BLOCKS.register("turntable", TurntableBlock::new);
+    /** 黑曜石汤锅 */
+    DeferredBlock<Block> OBSIDIAN_STOCKPOT = BLOCKS.register("obsidian_stockpot", ObsidianStockpotBlock::new);
 
 
     private static ItemLike lazyItem(Supplier<? extends Item> supplier) {

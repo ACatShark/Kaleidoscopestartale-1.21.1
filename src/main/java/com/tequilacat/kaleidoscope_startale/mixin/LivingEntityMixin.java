@@ -46,7 +46,7 @@ public abstract class LivingEntityMixin {
             argsOnly = true,
             ordinal = 0
     )
-    private MobEffectInstance KS$adjustEffectDuration(MobEffectInstance instance) {
+    private MobEffectInstance KST$adjustEffectDuration(MobEffectInstance instance) {
         if (instance == null || instance.isInfiniteDuration()) {
             return instance;
         }

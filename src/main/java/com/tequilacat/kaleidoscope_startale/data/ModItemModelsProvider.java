@@ -1,6 +1,7 @@
 package com.tequilacat.kaleidoscope_startale.data;
 
 import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.TeacupRegistry;
+import com.github.ysbbbbbb.kaleidoscopecookery.item.StockpotLidItem;
 import com.tequilacat.kaleidoscope_startale.KaleidoscopeStartale;
 import com.tequilacat.kaleidoscope_startale.init.KSBlocks;
 import com.tequilacat.kaleidoscope_startale.init.KSItems;
@@ -11,6 +12,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.client.model.generators.ItemModelBuilder;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public class ModItemModelsProvider extends ItemModelProvider {
@@ -83,6 +85,13 @@ public class ModItemModelsProvider extends ItemModelProvider {
         simpleBlockItem(KSBlocks.TURNTABLE.get());
         basicItem(KSItems.ROLLING_KITCHEN.get());
 //        basicItem(KSItems.WIGGLE_CAR.get());
+        simpleBlockItem(KSBlocks.OBSIDIAN_STOCKPOT.get());
+        ResourceLocation stockpotLid = BuiltInRegistries.ITEM.getKey(KSItems.OBSIDIAN_STOCKPOT_LID.get());
+        ModelFile normal = new ModelFile.UncheckedModelFile(KaleidoscopeStartale.id("item/obsidian_stockpot_lid_normal"));
+        ModelFile using = new ModelFile.UncheckedModelFile(KaleidoscopeStartale.id("item/obsidian_stockpot_lid_using"));
+        getBuilder(stockpotLid.toString())
+                .override().model(normal).predicate(StockpotLidItem.USING_PROPERTY, 0).end()
+                .override().model(using).predicate(StockpotLidItem.USING_PROPERTY, 1).end();
 
         // ==================== 茶叶 ====================
         basicItem(KSItems.GREEN_TEA_LEAVES.get());

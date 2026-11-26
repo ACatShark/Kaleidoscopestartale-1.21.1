@@ -25,7 +25,7 @@ public abstract class EntityRenderDispatcherMixin {
      * 标记是否已压入挤压变换矩阵。
      */
     @Unique
-    private boolean KS$squashPushed;
+    private boolean KST$squashPushed;
 
     /**
      * 压入挤压变换。
@@ -48,9 +48,9 @@ public abstract class EntityRenderDispatcherMixin {
             method = "render(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
             at = @At("HEAD")
     )
-    private void KS$pushSquash(Entity entity, double x, double y, double z, float yaw, float partialTick,
-                               PoseStack poseStack, MultiBufferSource buffer, int packedLight, CallbackInfo ci) {
-        KS$squashPushed = false;
+    private void KST$pushSquash(Entity entity, double x, double y, double z, float yaw, float partialTick,
+                                PoseStack poseStack, MultiBufferSource buffer, int packedLight, CallbackInfo ci) {
+        KST$squashPushed = false;
         if (!(entity instanceof LivingEntity living)) {
             return;
         }
@@ -63,7 +63,7 @@ public abstract class EntityRenderDispatcherMixin {
         poseStack.translate(x, y, z);
         poseStack.scale(xzScale, yScale, xzScale);
         poseStack.translate(-x, -y, -z);
-        KS$squashPushed = true;
+        KST$squashPushed = true;
     }
 
     /**
@@ -86,11 +86,11 @@ public abstract class EntityRenderDispatcherMixin {
             method = "render(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V",
             at = @At("RETURN")
     )
-    private void KS$popSquash(Entity entity, double x, double y, double z, float yaw, float partialTick,
-                              PoseStack poseStack, MultiBufferSource buffer, int packedLight, CallbackInfo ci) {
-        if (KS$squashPushed) {
+    private void KST$popSquash(Entity entity, double x, double y, double z, float yaw, float partialTick,
+                               PoseStack poseStack, MultiBufferSource buffer, int packedLight, CallbackInfo ci) {
+        if (KST$squashPushed) {
             poseStack.popPose();
-            KS$squashPushed = false;
+            KST$squashPushed = false;
         }
     }
 }

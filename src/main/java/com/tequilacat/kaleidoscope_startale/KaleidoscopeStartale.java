@@ -27,6 +27,7 @@ public class KaleidoscopeStartale {
         KSBlocks.register(modEventBus);
         KSItems.register(modEventBus);
         KSBlockEntities.register(modEventBus);
+        KSBlockEntityTypes.register(modEventBus);
         KSRecipes.register(modEventBus);
         KSSounds.register(modEventBus);
         KSFluids.register(modEventBus);

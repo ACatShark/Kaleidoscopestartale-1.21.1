@@ -145,6 +145,10 @@ public interface KSItems {
     DeferredItem<PetterItem> PETTER = ITEMS.register("petter", () -> new PetterItem(new Item.Properties().stacksTo(1).durability(700)));
     /** 转台 */
     DeferredItem<Item> TURNTABLE = ITEMS.register("turntable", () -> new BlockItem(KSBlocks.TURNTABLE.get(), new Item.Properties()));
+    /** 黑曜石汤锅 */
+    DeferredItem<Item> OBSIDIAN_STOCKPOT = ITEMS.register("obsidian_stockpot", () -> new BlockItem(KSBlocks.OBSIDIAN_STOCKPOT.get(), new Item.Properties()));
+    /** 黑曜石汤锅盖 */
+    DeferredItem<Item> OBSIDIAN_STOCKPOT_LID = ITEMS.register("obsidian_stockpot_lid", ObsidianStockpotLidItem::new);
 
 
     // ==================== 载具 ====================

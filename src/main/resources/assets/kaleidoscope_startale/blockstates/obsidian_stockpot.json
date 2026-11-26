@@ -1,0 +1,484 @@
+{
+  "variants": {
+    "facing=east,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=east,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 90
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid"
+    },
+    "facing=north,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=north,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid"
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=south,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 180
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=false,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_chains_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=false,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=false,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=false,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=true,waterlogged=false,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=false": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    },
+    "facing=west,has_base=true,has_chains=true,has_lid=true,waterlogged=true,batch=true": {
+      "model": "kaleidoscope_startale:block/obsidian_stockpot_base_has_lid",
+      "y": 270
+    }
+  }
+}

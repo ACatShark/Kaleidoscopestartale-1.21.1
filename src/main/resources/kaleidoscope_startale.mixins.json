@@ -5,7 +5,8 @@
   "client": [
     "client.CreativeModeInventoryScreenInvoker",
     "client.CreativeSectionButtonsMixin",
-    "client.EntityRenderDispatcherMixin"
+    "client.EntityRenderDispatcherMixin",
+    "client.StockpotPortalRenderMixin"
   ],
   "mixins": [
     "AnvilMenuMixin",
@@ -15,6 +16,7 @@
     "ItemStackMixin",
     "LivingEntityMixin",
     "PlayerMixin",
+    "StockpotBlockEntityAccessor",
     "TeapotBlockEntityMixin"
   ],
   "injectors": {

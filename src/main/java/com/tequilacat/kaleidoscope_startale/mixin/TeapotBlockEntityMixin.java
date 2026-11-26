@@ -77,13 +77,13 @@ public abstract class TeapotBlockEntityMixin {
      * 触发方块实体刷新（同步到客户端）。
      */
     @Unique
-    private void KS$refresh() {
+    private void KST$refresh() {
         ((BaseBlockEntity) (Object) this).refresh();
     }
 
     /** 冷萃配方查询缓存，避免每次 tick 都进行完整配方匹配 */
     @Unique
-    private RecipeManager.CachedCheck<TeapotInput, ColdBrewTeapotRecipe> KS$coldBrewCheck;
+    private RecipeManager.CachedCheck<TeapotInput, ColdBrewTeapotRecipe> KST$coldBrewCheck;
 
     /**
      * 注入 tick 方法：若下方为灵魂火源，则执行冷萃逻辑并取消原 tick。
@@ -92,12 +92,12 @@ public abstract class TeapotBlockEntityMixin {
      * @param ci    回调信息，用于取消原方法执行
      */
     @Inject(method = "tick", at = @At("HEAD"), cancellable = true)
-    private void KS$tickSoulFire(Level level, CallbackInfo ci) {
-        if (!KS$hasSoulFireSource(level)) {
+    private void KST$tickSoulFire(Level level, CallbackInfo ci) {
+        if (!KST$hasSoulFireSource(level)) {
             return;
         }
         ci.cancel();
-        KS$tickColdBrew(level);
+        KST$tickColdBrew(level);
     }
 
     /**
@@ -110,7 +110,7 @@ public abstract class TeapotBlockEntityMixin {
      * @param level 世界实例
      */
     @Unique
-    private void KS$tickColdBrew(Level level) {
+    private void KST$tickColdBrew(Level level) {
         BlockPos pos = ((BlockEntity) (Object) this).getBlockPos();
 
         // 放入原料阶段
@@ -122,7 +122,7 @@ public abstract class TeapotBlockEntityMixin {
                     return;
                 }
                 // 没有灵魂火，不进行
-                if (!KS$hasSoulFireSource(level)) {
+                if (!KST$hasSoulFireSource(level)) {
                     return;
                 }
 
@@ -135,19 +135,19 @@ public abstract class TeapotBlockEntityMixin {
                 // 材料放入冷却阶段
                 if (this.currentTick > 0) {
                     this.currentTick = Math.max(-1, this.currentTick - 23);
-                    this.KS$refresh();
+                    this.KST$refresh();
                     return;
                 }
                 // 时间到，查找冷萃配方并进入 PROCESSING
                 TeapotInput container = new TeapotInput(this.input, this.teaFluidId);
                 Optional<RecipeHolder<ColdBrewTeapotRecipe>> recipeOpt =
-                        KS$getColdBrewCheck().getRecipeFor(container, level);
+                        KST$getColdBrewCheck().getRecipeFor(container, level);
                 if (recipeOpt.isPresent()) {
                     ColdBrewTeapotRecipe recipe = recipeOpt.get().value();
                     this.result = recipe.assemble(container, level.registryAccess());
                     this.currentTick = recipe.time();
                     this.status = ITeapot.PROCESSING;
-                    this.KS$refresh();
+                    this.KST$refresh();
                     return;
                 }
                 // 配方找不到，弹出原料
@@ -156,7 +156,7 @@ public abstract class TeapotBlockEntityMixin {
                 this.result = ItemStack.EMPTY;
                 this.status = ITeapot.PUT_INGREDIENT;
                 this.currentTick = -1;
-                this.KS$refresh();
+                this.KST$refresh();
             }
             return;
         }
@@ -165,7 +165,7 @@ public abstract class TeapotBlockEntityMixin {
         if (status == ITeapot.PROCESSING) {
             long offset = level.getGameTime() + pos.hashCode();
             if (Math.floorMod(offset, 23) == 0) {
-                if (!KS$hasSoulFireSource(level)) {
+                if (!KST$hasSoulFireSource(level)) {
                     return;
                 }
 
@@ -173,12 +173,12 @@ public abstract class TeapotBlockEntityMixin {
 
                 if (currentTick > 0) {
                     this.currentTick = Math.max(-1, this.currentTick - 23);
-                    this.KS$refresh();
+                    this.KST$refresh();
                     return;
                 }
                 this.status = ITeapot.FINISHED;
                 this.currentTick = -1;
-                this.KS$refresh();
+                this.KST$refresh();
             }
         }
 
@@ -186,7 +186,7 @@ public abstract class TeapotBlockEntityMixin {
         if (status == ITeapot.FINISHED) {
             long offset = level.getGameTime() + pos.hashCode();
             if (Math.floorMod(offset, 11) == 0) {
-                if (!KS$hasSoulFireSource(level)) {
+                if (!KST$hasSoulFireSource(level)) {
                     this.boilingState.stop();
                     this.onFinishEffects(level);
                 } else {
@@ -223,7 +223,7 @@ public abstract class TeapotBlockEntityMixin {
      * @return 下方为有效灵魂火源返回 true
      */
     @Unique
-    private boolean KS$hasSoulFireSource(Level level) {
+    private boolean KST$hasSoulFireSource(Level level) {
         BlockPos belowPos = ((BlockEntity) (Object) this).getBlockPos().below();
         BlockState belowState = level.getBlockState(belowPos);
         if (belowState.is(Blocks.SOUL_CAMPFIRE)) {
@@ -241,10 +241,10 @@ public abstract class TeapotBlockEntityMixin {
      * @return 冷萃配方查询缓存
      */
     @Unique
-    private RecipeManager.CachedCheck<TeapotInput, ColdBrewTeapotRecipe> KS$getColdBrewCheck() {
-        if (KS$coldBrewCheck == null) {
-            KS$coldBrewCheck = RecipeManager.createCheck(KSRecipes.COLD_BREW_TEAPOT_TYPE);
+    private RecipeManager.CachedCheck<TeapotInput, ColdBrewTeapotRecipe> KST$getColdBrewCheck() {
+        if (KST$coldBrewCheck == null) {
+            KST$coldBrewCheck = RecipeManager.createCheck(KSRecipes.COLD_BREW_TEAPOT_TYPE);
         }
-        return KS$coldBrewCheck;
+        return KST$coldBrewCheck;
     }
 }

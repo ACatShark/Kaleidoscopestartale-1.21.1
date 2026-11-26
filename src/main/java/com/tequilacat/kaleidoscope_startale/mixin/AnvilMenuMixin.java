@@ -33,12 +33,12 @@ public abstract class AnvilMenuMixin {
      * @param callbackInfo 回调信息
      */
     @Inject(method = "createResult", at = @At("TAIL"))
-    private void KS$halveAnvilCost(CallbackInfo callbackInfo) {
+    private void KST$halveAnvilCost(CallbackInfo callbackInfo) {
         int current = this.cost.get();
         if (current <= 1) {
             return;
         }
-        Player player = ((ItemCombinerMenuAccessor) this).KS$getPlayer();
+        Player player = ((ItemCombinerMenuAccessor) this).KST$getPlayer();
         if (player == null || !player.hasEffect(KSEffects.SMART)) {
             return;
         }

@@ -29,7 +29,7 @@ public abstract class PlayerMixin {
             at = @At("HEAD"),
             argsOnly = true
     )
-    private float KS$amplifyExhaustion(float exhaustion) {
+    private float KST$amplifyExhaustion(float exhaustion) {
         Player self = (Player) (Object) this;
         if (!self.hasEffect(KSEffects.BLOODTHIRST)) {
             return exhaustion;
@@ -50,7 +50,7 @@ public abstract class PlayerMixin {
             at = @At("HEAD"),
             argsOnly = true
     )
-    private int KS$halveEnchantmentCost(int levelCost) {
+    private int KST$halveEnchantmentCost(int levelCost) {
         Player self = (Player) (Object) this;
         if (levelCost <= 1 || !self.hasEffect(KSEffects.SMART)) {
             return levelCost;

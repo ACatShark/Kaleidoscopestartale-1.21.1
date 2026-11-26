@@ -22,5 +22,5 @@ public interface CreativeModeInventoryScreenInvoker {
      * @param items 物品集合
      */
     @Invoker("refreshCurrentTabContents")
-    void KS$refreshCurrentTabContents(Collection<ItemStack> items);
+    void KST$refreshCurrentTabContents(Collection<ItemStack> items);
 }

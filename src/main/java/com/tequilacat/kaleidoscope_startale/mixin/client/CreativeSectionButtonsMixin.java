@@ -41,7 +41,7 @@ public abstract class CreativeSectionButtonsMixin
 
     /** 本界面创建的分区按钮。 */
     @Unique
-    private final List<CreativeTabSectionButton> KS$sectionButtons = new ArrayList<>();
+    private final List<CreativeTabSectionButton> KST$sectionButtons = new ArrayList<>();
 
     /**
      * 私有构造函数。
@@ -59,11 +59,11 @@ public abstract class CreativeSectionButtonsMixin
      * @param ci  回调
      */
     @Inject(method = "selectTab", at = @At("HEAD"))
-    private void KS$rebuildSectionButtons(CreativeModeTab tab, CallbackInfo ci) {
-        for (CreativeTabSectionButton button : this.KS$sectionButtons) {
+    private void KST$rebuildSectionButtons(CreativeModeTab tab, CallbackInfo ci) {
+        for (CreativeTabSectionButton button : this.KST$sectionButtons) {
             this.removeWidget(button);
         }
-        this.KS$sectionButtons.clear();
+        this.KST$sectionButtons.clear();
         if (tab != KSCreativeModeTabs.STARTALE_TAB.get()) {
             return;
         }
@@ -73,8 +73,8 @@ public abstract class CreativeSectionButtonsMixin
             int x = this.leftPos - 27 - (i / 4) * 28;
             int y = this.topPos + 10 + (i % 4) * 28;
             CreativeTabSectionButton button = new CreativeTabSectionButton(x, y, index, sections.get(i),
-                    pressed -> this.KS$onSectionPressed(index));
-            this.KS$sectionButtons.add(button);
+                    pressed -> this.KST$onSectionPressed(index));
+            this.KST$sectionButtons.add(button);
             this.addRenderableWidget(button);
         }
     }
@@ -85,7 +85,7 @@ public abstract class CreativeSectionButtonsMixin
      * @param index 分区下标
      */
     @Unique
-    private void KS$onSectionPressed(int index) {
+    private void KST$onSectionPressed(int index) {
         if (Screen.hasShiftDown()) {
             KSCreativeSections.toggleSection(index);
         } else {
@@ -101,6 +101,6 @@ public abstract class CreativeSectionButtonsMixin
                 player.canUseGameMasterBlocks() && this.displayOperatorCreativeTab,
                 player.level().registryAccess());
         selectedTab.buildContents(parameters);
-        ((CreativeModeInventoryScreenInvoker) this).KS$refreshCurrentTabContents(selectedTab.getDisplayItems());
+        ((CreativeModeInventoryScreenInvoker) this).KST$refreshCurrentTabContents(selectedTab.getDisplayItems());
     }
 }

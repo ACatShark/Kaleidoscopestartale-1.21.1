@@ -1,10 +1,13 @@
 package com.tequilacat.kaleidoscope_startale.compat.jei;
 
+import com.github.ysbbbbbb.kaleidoscopecookery.compat.jei.category.FlexStockpotRecipeCategory;
+import com.github.ysbbbbbb.kaleidoscopecookery.compat.jei.category.StockpotRecipeCategory;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.ModBlocks;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.ModItems;
 import com.github.ysbbbbbb.kaleidoscopetavern.compat.jei.category.PressingTubCategory;
 import com.tequilacat.kaleidoscope_startale.KaleidoscopeStartale;
 import com.tequilacat.kaleidoscope_startale.compat.jei.category.*;
+import com.tequilacat.kaleidoscope_startale.init.KSItems;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.registration.IRecipeCatalystRegistration;
@@ -65,6 +68,10 @@ public class ModJeiPlugin implements IModPlugin {
         registration.addRecipeCatalyst(ModItems.TEAPOT.get(), ColdBrewTeapotRecipeCategory.TYPE);
         registration.addRecipeCatalyst(ModBlocks.BAMBOO_TRAY.get(), FermentingRecipeCategory.TYPE);
         registration.addRecipeCatalyst(ModBlocks.BAMBOO_TRAY.get(), ScentingRecipeCategory.TYPE);
+
+        // 黑曜石汤锅用森罗物语的汤锅配方
+        registration.addRecipeCatalyst(KSItems.OBSIDIAN_STOCKPOT.get(), StockpotRecipeCategory.TYPE);
+        registration.addRecipeCatalyst(KSItems.OBSIDIAN_STOCKPOT.get(), FlexStockpotRecipeCategory.TYPE);
     }
 
     /**
